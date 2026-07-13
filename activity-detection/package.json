@@ -1,0 +1,17 @@
+{
+  "name": "@fluxer-meta/activity-detection",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reference implementation for Fluxer process and RPC activity detection.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs && node examples/demo.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.15",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Minecraft",
+    "aliases": ["Minecraft: Java Edition"],
+    "icon": "minecraft.png",
+    "executables": [
+      { "name": "minecraft.windows.exe", "os": "win32" },
+      { "name": ">javaw.exe", "os": "win32", "arguments": "net.minecraft.client.main.Main" },
+      { "name": ">java", "os": "darwin", "arguments": "net.minecraft.client.main.Main" },
+      { "name": ">java", "os": "linux", "arguments": "net.minecraft.client.main.Main" }
+    ]
+  },
+  {
+    "name": "Spotify",
+    "aliases": ["Spotify Music"],
+    "icon": "spotify.png",
+    "executables": [
+      { "name": "spotify.exe", "os": "win32" },
+      { "name": "spotify", "os": "linux" },
+      { "name": "spotify.app", "os": "darwin" }
+    ]
+  }
+]
